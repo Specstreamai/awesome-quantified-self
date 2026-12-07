@@ -23,6 +23,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Quantified Self](http://quantifiedself.com/) - Official website.
 - [Flowing Data](http://flowingdata.com/category/self-surveillance/) - Self surveillance and quantification news.
 - [Wolfram Connected Devices Project](http://devices.wolfram.com/) - IoT and Quantified Self device list.
+- [SpecStream Data Catalog](https://specstream.ai/data) : 17M+ structured CSV datasets across 105+ families covering global companies, legal subprocessors, SEC filings, and patents with source URLs.
 
 ## Articles & Blogs
 
